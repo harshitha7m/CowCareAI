@@ -1,0 +1,380 @@
+{
+  "selection": {
+    "primary": [
+      {
+        "model": "logreg_C0.01",
+        "val_macro_f1": 0.6702161414895709,
+        "fit_s": 22.3
+      },
+      {
+        "model": "logreg_C0.1",
+        "val_macro_f1": 0.6309182731838989,
+        "fit_s": 32.0
+      },
+      {
+        "model": "logreg_C1.0",
+        "val_macro_f1": 0.5942741644653022,
+        "fit_s": 32.6
+      },
+      {
+        "model": "mlp256_alpha0.001",
+        "val_macro_f1": 0.6761940705045617,
+        "fit_s": 35.9
+      },
+      {
+        "model": "mlp256_alpha0.01",
+        "val_macro_f1": 0.6752837319089313,
+        "fit_s": 39.1
+      }
+    ],
+    "posture": [
+      {
+        "model": "logreg_C0.01",
+        "val_macro_f1": 0.9679000284862905,
+        "fit_s": 2.9
+      },
+      {
+        "model": "logreg_C0.1",
+        "val_macro_f1": 0.9580363619706591,
+        "fit_s": 3.3
+      },
+      {
+        "model": "logreg_C1.0",
+        "val_macro_f1": 0.949214965686725,
+        "fit_s": 3.1
+      },
+      {
+        "model": "mlp256_alpha0.001",
+        "val_macro_f1": 0.96922666544515,
+        "fit_s": 43.2
+      },
+      {
+        "model": "mlp256_alpha0.01",
+        "val_macro_f1": 0.9696929280899205,
+        "fit_s": 30.6
+      }
+    ],
+    "activity": [
+      {
+        "model": "logreg_C0.01",
+        "val_macro_f1": 0.6715625601733852,
+        "fit_s": 18.4
+      },
+      {
+        "model": "logreg_C0.1",
+        "val_macro_f1": 0.6491810166608227,
+        "fit_s": 25.6
+      },
+      {
+        "model": "logreg_C1.0",
+        "val_macro_f1": 0.6302790600658601,
+        "fit_s": 24.1
+      },
+      {
+        "model": "mlp256_alpha0.001",
+        "val_macro_f1": 0.6770694070833737,
+        "fit_s": 37.5
+      },
+      {
+        "model": "mlp256_alpha0.01",
+        "val_macro_f1": 0.6768425542391927,
+        "fit_s": 42.5
+      }
+    ]
+  },
+  "test": {
+    "primary": {
+      "n": 3670,
+      "accuracy": 0.7136239782016349,
+      "balanced_accuracy": 0.6163154066653872,
+      "macro_f1": 0.621662007131776,
+      "per_class": {
+        "Drinking_Water": {
+          "precision": 0.47368421052631576,
+          "recall": 0.34615384615384615,
+          "f1": 0.4,
+          "support": 104
+        },
+        "Foraging": {
+          "precision": 0.6507352941176471,
+          "recall": 0.7436974789915967,
+          "f1": 0.6941176470588235,
+          "support": 476
+        },
+        "Lying_Down": {
+          "precision": 0.6855670103092784,
+          "recall": 0.512853470437018,
+          "f1": 0.586764705882353,
+          "support": 778
+        },
+        "Rumination": {
+          "precision": 0.5234192037470726,
+          "recall": 0.5866141732283464,
+          "f1": 0.5532178217821783,
+          "support": 762
+        },
+        "Standing": {
+          "precision": 0.8568773234200744,
+          "recall": 0.892258064516129,
+          "f1": 0.8742098609355247,
+          "support": 1550
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Drinking_Water",
+          "Foraging",
+          "Lying_Down",
+          "Rumination",
+          "Standing"
+        ],
+        "matrix": [
+          [
+            36,
+            0,
+            0,
+            0,
+            68
+          ],
+          [
+            0,
+            354,
+            0,
+            43,
+            79
+          ],
+          [
+            0,
+            3,
+            399,
+            336,
+            40
+          ],
+          [
+            0,
+            106,
+            165,
+            447,
+            44
+          ],
+          [
+            40,
+            81,
+            18,
+            28,
+            1383
+          ]
+        ]
+      },
+      "model": "mlp256_alpha0.001"
+    },
+    "posture": {
+      "n": 3670,
+      "accuracy": 0.9760217983651226,
+      "balanced_accuracy": 0.9747094832546646,
+      "macro_f1": 0.9747094832546646,
+      "per_class": {
+        "lying": {
+          "precision": 0.9689484827099506,
+          "recall": 0.9689484827099506,
+          "f1": 0.9689484827099506,
+          "support": 1417
+        },
+        "stand": {
+          "precision": 0.9804704837993786,
+          "recall": 0.9804704837993786,
+          "f1": 0.9804704837993786,
+          "support": 2253
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "lying",
+          "stand"
+        ],
+        "matrix": [
+          [
+            1373,
+            44
+          ],
+          [
+            44,
+            2209
+          ]
+        ]
+      },
+      "model": "mlp256_alpha0.01"
+    },
+    "activity": {
+      "n": 3670,
+      "accuracy": 0.729700272479564,
+      "balanced_accuracy": 0.60602064708004,
+      "macro_f1": 0.6049433965181583,
+      "per_class": {
+        "drinking": {
+          "precision": 0.44594594594594594,
+          "recall": 0.3173076923076923,
+          "f1": 0.3707865168539326,
+          "support": 104
+        },
+        "foraging": {
+          "precision": 0.6491228070175439,
+          "recall": 0.7773109243697479,
+          "f1": 0.7074569789674953,
+          "support": 476
+        },
+        "none": {
+          "precision": 0.8267959453503746,
+          "recall": 0.8058419243986255,
+          "f1": 0.81618446813139,
+          "support": 2328
+        },
+        "rumination": {
+          "precision": 0.5270805812417437,
+          "recall": 0.5236220472440944,
+          "f1": 0.5253456221198156,
+          "support": 762
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "drinking",
+          "foraging",
+          "none",
+          "rumination"
+        ],
+        "matrix": [
+          [
+            33,
+            0,
+            69,
+            2
+          ],
+          [
+            1,
+            370,
+            71,
+            34
+          ],
+          [
+            40,
+            90,
+            1876,
+            322
+          ],
+          [
+            0,
+            110,
+            253,
+            399
+          ]
+        ]
+      },
+      "model": "mlp256_alpha0.001"
+    }
+  },
+  "loco": {
+    "0": {
+      "n": 2288,
+      "macro_f1": 0.5374443107647044,
+      "balanced_accuracy": 0.6813327669945317
+    },
+    "1": {
+      "n": 3443,
+      "macro_f1": 0.6165253991872739,
+      "balanced_accuracy": 0.6111346430450425
+    },
+    "2": {
+      "n": 3482,
+      "macro_f1": 0.4551112189430042,
+      "balanced_accuracy": 0.5267032168607001
+    },
+    "3": {
+      "n": 4090,
+      "macro_f1": 0.43839302184416606,
+      "balanced_accuracy": 0.466354692752377
+    },
+    "4": {
+      "n": 1896,
+      "macro_f1": 0.5191844431821948,
+      "balanced_accuracy": 0.6802891756467686
+    },
+    "5": {
+      "n": 3704,
+      "macro_f1": 0.5725479155933693,
+      "balanced_accuracy": 0.5824561592458022
+    },
+    "6": {
+      "n": 2726,
+      "macro_f1": 0.3846655558998087,
+      "balanced_accuracy": 0.3962388376092278
+    }
+  },
+  "bootstrap": {
+    "primary": {
+      "macro_f1": [
+        0.5626768437385578,
+        0.6749925511445761
+      ]
+    },
+    "posture": {
+      "macro_f1": [
+        0.9632506438689629,
+        0.9842124840756947
+      ]
+    },
+    "activity": {
+      "macro_f1": [
+        0.5433701395296793,
+        0.6576240314145891
+      ]
+    }
+  },
+  "meta": {
+    "version": "20261022-031858",
+    "backbone": "torchvision efficientnet_b0 IMAGENET1K_V1 (frozen)",
+    "imgsz": 224,
+    "crop_context": 0.1,
+    "heads": {
+      "primary": {
+        "model": "mlp256_alpha0.001",
+        "classes": [
+          "Drinking_Water",
+          "Foraging",
+          "Lying_Down",
+          "Rumination",
+          "Standing"
+        ]
+      },
+      "posture": {
+        "model": "mlp256_alpha0.01",
+        "classes": [
+          "lying",
+          "stand"
+        ]
+      },
+      "activity": {
+        "model": "mlp256_alpha0.001",
+        "classes": [
+          "drinking",
+          "foraging",
+          "none",
+          "rumination"
+        ]
+      }
+    },
+    "split": "within each camera block: contiguous video-ID ranges 70/15/15 (train/val/test)",
+    "n_boxes": {
+      "train": 16906,
+      "val": 4723,
+      "test": 3670
+    },
+    "n_videos": {
+      "train": 375,
+      "val": 81,
+      "test": 81
+    },
+    "sklearn": "1.7.2"
+  },
+  "runtime_s": 998.6
+}

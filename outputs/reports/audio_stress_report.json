@@ -1,0 +1,369 @@
+{
+  "meta": {
+    "task": "stress",
+    "version": "20261022-023245",
+    "features": "cnn14",
+    "C": 0.01,
+    "threshold": 0.57,
+    "labels": {
+      "0": "calm",
+      "1": "stressed"
+    },
+    "positive_label": "stressed",
+    "window_s": 2.0,
+    "hop_s": 1.0,
+    "sample_rate": 16000,
+    "aggregation": "mean of window probabilities per clip",
+    "manifest": "cowrumia",
+    "group_column": "shared_group",
+    "include_bt_copies": false,
+    "trained_on": "original audio",
+    "n_train_clips": 480,
+    "n_test_clips": 119,
+    "train_groups": 474,
+    "test_groups": 118,
+    "sklearn": "1.7.2",
+    "note": "re-run 2026-11-16 (identical weights) to add the simulated-CCTV evaluation"
+  },
+  "cv": [
+    {
+      "features": "handcrafted",
+      "C": 0.001,
+      "oof_roc_auc": 0.8047469533287213,
+      "oof_auc_original": 0.8047469533287213,
+      "oof_auc_cctv_g711": 0.7928795700069182,
+      "oof_macro_f1_at_0_5": 0.6086697857525836,
+      "oof_bal_acc_at_0_5": 0.7471928050662551
+    },
+    {
+      "features": "handcrafted",
+      "C": 0.01,
+      "oof_roc_auc": 0.836144963014209,
+      "oof_auc_original": 0.836144963014209,
+      "oof_auc_cctv_g711": 0.7920813155233888,
+      "oof_macro_f1_at_0_5": 0.696004386006371,
+      "oof_bal_acc_at_0_5": 0.787052312277154
+    },
+    {
+      "features": "handcrafted",
+      "C": 0.1,
+      "oof_roc_auc": 0.8506199776488745,
+      "oof_auc_original": 0.8506199776488745,
+      "oof_auc_cctv_g711": 0.7691448033633123,
+      "oof_macro_f1_at_0_5": 0.7020991785822939,
+      "oof_bal_acc_at_0_5": 0.7214890106966101
+    },
+    {
+      "features": "handcrafted",
+      "C": 1.0,
+      "oof_roc_auc": 0.8317279548720131,
+      "oof_auc_original": 0.8317279548720131,
+      "oof_auc_cctv_g711": 0.7185354691075516,
+      "oof_macro_f1_at_0_5": 0.6999347684279191,
+      "oof_bal_acc_at_0_5": 0.6957586078441808
+    },
+    {
+      "features": "cnn14",
+      "C": 0.001,
+      "oof_roc_auc": 0.8470544409557768,
+      "oof_auc_original": 0.8470544409557768,
+      "oof_auc_cctv_g711": 0.8161886009259751,
+      "oof_macro_f1_at_0_5": 0.7257644316467846,
+      "oof_bal_acc_at_0_5": 0.7645681443244106
+    },
+    {
+      "features": "cnn14",
+      "C": 0.01,
+      "oof_roc_auc": 0.8514182321324038,
+      "oof_auc_original": 0.8514182321324038,
+      "oof_auc_cctv_g711": 0.7837262519291149,
+      "oof_macro_f1_at_0_5": 0.6904361461323487,
+      "oof_bal_acc_at_0_5": 0.7005215262625725
+    },
+    {
+      "features": "cnn14",
+      "C": 0.1,
+      "oof_roc_auc": 0.8341227183226013,
+      "oof_auc_original": 0.8341227183226013,
+      "oof_auc_cctv_g711": 0.7459422063753925,
+      "oof_macro_f1_at_0_5": 0.6590909090909092,
+      "oof_bal_acc_at_0_5": 0.649246979937204
+    },
+    {
+      "features": "cnn14",
+      "C": 1.0,
+      "oof_roc_auc": 0.8236389761055825,
+      "oof_auc_original": 0.8236389761055825,
+      "oof_auc_cctv_g711": 0.736682454366452,
+      "oof_macro_f1_at_0_5": 0.6681913782706534,
+      "oof_bal_acc_at_0_5": 0.6526794742163802
+    },
+    {
+      "features": "duration_only_baseline",
+      "C": 1.0,
+      "oof_roc_auc": 0.6903836943217498,
+      "oof_auc_original": NaN,
+      "oof_auc_cctv_g711": NaN,
+      "oof_macro_f1_at_0_5": 0.5426334629548557,
+      "oof_bal_acc_at_0_5": 0.6838912245223777
+    }
+  ],
+  "oof_train_metrics": {
+    "n": 480,
+    "threshold": 0.57,
+    "accuracy": 0.8791666666666667,
+    "balanced_accuracy": 0.7449310840295886,
+    "macro_f1": 0.6974439227960355,
+    "roc_auc": 0.8514182321324038,
+    "per_class": {
+      "calm": {
+        "precision": 0.38461538461538464,
+        "recall": 0.5813953488372093,
+        "f1": 0.46296296296296297,
+        "support": 43
+      },
+      "stressed": {
+        "precision": 0.9566265060240964,
+        "recall": 0.9084668192219679,
+        "f1": 0.931924882629108,
+        "support": 437
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "calm",
+        "stressed"
+      ],
+      "matrix": [
+        [
+          25,
+          18
+        ],
+        [
+          40,
+          397
+        ]
+      ]
+    }
+  },
+  "test_metrics": {
+    "n": 119,
+    "threshold": 0.57,
+    "accuracy": 0.9327731092436975,
+    "balanced_accuracy": 0.8146417445482865,
+    "macro_f1": 0.8146417445482865,
+    "roc_auc": 0.9384735202492211,
+    "per_class": {
+      "calm": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 12
+      },
+      "stressed": {
+        "precision": 0.9626168224299065,
+        "recall": 0.9626168224299065,
+        "f1": 0.9626168224299065,
+        "support": 107
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "calm",
+        "stressed"
+      ],
+      "matrix": [
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          103
+        ]
+      ]
+    },
+    "cctv_g711_simulated": {
+      "n": 119,
+      "threshold": 0.57,
+      "accuracy": 0.8907563025210085,
+      "balanced_accuracy": 0.7172897196261683,
+      "macro_f1": 0.7094835680751174,
+      "roc_auc": 0.8605919003115264,
+      "per_class": {
+        "calm": {
+          "precision": 0.46153846153846156,
+          "recall": 0.5,
+          "f1": 0.48,
+          "support": 12
+        },
+        "stressed": {
+          "precision": 0.9433962264150944,
+          "recall": 0.9345794392523364,
+          "f1": 0.9389671361502347,
+          "support": 107
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "calm",
+          "stressed"
+        ],
+        "matrix": [
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            100
+          ]
+        ]
+      }
+    },
+    "at_threshold_0_5": {
+      "n": 119,
+      "threshold": 0.5,
+      "accuracy": 0.9411764705882353,
+      "balanced_accuracy": 0.7453271028037383,
+      "macro_f1": 0.7998077385243931,
+      "roc_auc": 0.9384735202492211,
+      "per_class": {
+        "calm": {
+          "precision": 0.8571428571428571,
+          "recall": 0.5,
+          "f1": 0.631578947368421,
+          "support": 12
+        },
+        "stressed": {
+          "precision": 0.9464285714285714,
+          "recall": 0.9906542056074766,
+          "f1": 0.9680365296803652,
+          "support": 107
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "calm",
+          "stressed"
+        ],
+        "matrix": [
+          [
+            6,
+            6
+          ],
+          [
+            1,
+            106
+          ]
+        ]
+      }
+    },
+    "bootstrap_95ci_grouped": {
+      "macro_f1": [
+        0.6724706931702344,
+        0.924066924066924
+      ],
+      "balanced_accuracy": [
+        0.6651684253246753,
+        0.9782655547226387
+      ]
+    }
+  },
+  "duration_only_baseline_test": {
+    "n": 119,
+    "threshold": 0.5,
+    "accuracy": 0.6974789915966386,
+    "balanced_accuracy": 0.7207943925233644,
+    "macro_f1": 0.5688405797101449,
+    "roc_auc": 0.7052180685358255,
+    "per_class": {
+      "calm": {
+        "precision": 0.21428571428571427,
+        "recall": 0.75,
+        "f1": 0.3333333333333333,
+        "support": 12
+      },
+      "stressed": {
+        "precision": 0.961038961038961,
+        "recall": 0.6915887850467289,
+        "f1": 0.8043478260869565,
+        "support": 107
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "calm",
+        "stressed"
+      ],
+      "matrix": [
+        [
+          9,
+          3
+        ],
+        [
+          33,
+          74
+        ]
+      ]
+    },
+    "note": "logistic regression on log(clip duration) only - a shortcut, not a usable model"
+  },
+  "test_breakdown": [
+    {
+      "source_prefix": "Berlin",
+      "n": 19,
+      "positives": 19,
+      "accuracy": 0.9473684210526315
+    },
+    {
+      "source_prefix": "Berlin_Watusi",
+      "n": 2,
+      "positives": 1,
+      "accuracy": 0.5
+    },
+    {
+      "source_prefix": "CMYT",
+      "n": 1,
+      "positives": 0,
+      "accuracy": 1.0
+    },
+    {
+      "source_prefix": "Inicial",
+      "n": 3,
+      "positives": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "source_prefix": "NRYT",
+      "n": 2,
+      "positives": 0,
+      "accuracy": 1.0
+    },
+    {
+      "source_prefix": "Posta",
+      "n": 74,
+      "positives": 69,
+      "accuracy": 0.9594594594594594
+    },
+    {
+      "source_prefix": "Posta_Madre",
+      "n": 4,
+      "positives": 4,
+      "accuracy": 1.0
+    },
+    {
+      "source_prefix": "Posta_Watusi",
+      "n": 2,
+      "positives": 2,
+      "accuracy": 1.0
+    },
+    {
+      "source_prefix": "Venaderos",
+      "n": 12,
+      "positives": 11,
+      "accuracy": 0.9166666666666666
+    }
+  ],
+  "runtime_s": 19.3
+}

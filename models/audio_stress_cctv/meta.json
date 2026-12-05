@@ -1,0 +1,25 @@
+{
+  "task": "stress",
+  "version": "20261116-225342",
+  "features": "cnn14",
+  "C": 0.001,
+  "threshold": 0.43,
+  "labels": {
+    "0": "calm",
+    "1": "stressed"
+  },
+  "positive_label": "stressed",
+  "window_s": 2.0,
+  "hop_s": 1.0,
+  "sample_rate": 16000,
+  "aggregation": "mean of window probabilities per clip",
+  "manifest": "cowrumia",
+  "group_column": "shared_group",
+  "include_bt_copies": false,
+  "trained_on": "original + simulated CCTV (8 kHz G.711) audio",
+  "n_train_clips": 480,
+  "n_test_clips": 119,
+  "train_groups": 474,
+  "test_groups": 118,
+  "sklearn": "1.7.2"
+}

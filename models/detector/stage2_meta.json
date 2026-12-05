@@ -1,0 +1,41 @@
+{
+  "version": "20261022-041612",
+  "base": "yolo11n.pt (COCO)",
+  "init": "models/detector/stage1_frozen_best.pt",
+  "epochs": 10,
+  "imgsz": 416,
+  "freeze": 0,
+  "frames_per_video": 2,
+  "dataset": {
+    "train": {
+      "images": 742,
+      "boxes": 5634,
+      "videos": 372
+    },
+    "val": {
+      "images": 162,
+      "boxes": 1575,
+      "videos": 81
+    }
+  },
+  "train_seconds": 2709.1,
+  "split": "CBVD-5 train videos (val videos for early stopping); test unseen",
+  "stages": [
+    {
+      "stage": 1,
+      "freeze": 10,
+      "epochs_run": 4,
+      "seconds": 633.0,
+      "best_val_mAP50": 0.61311,
+      "note": "stopped at plateau"
+    },
+    {
+      "stage": 2,
+      "freeze": 0,
+      "epochs_run": 10,
+      "seconds": 2076.1,
+      "best_val_mAP50": 0.79775,
+      "init": "stage 1 best (train videos only)"
+    }
+  ]
+}

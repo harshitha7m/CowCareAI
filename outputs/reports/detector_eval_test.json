@@ -1,0 +1,125 @@
+{
+  "split": "test",
+  "results": {
+    "cbvd_finetuned_yolo11n_416": {
+      "AP50": 0.7766,
+      "precision_at_conf": 0.7355,
+      "recall_at_conf": 0.7085,
+      "count_MAE": 1.685,
+      "gt_boxes": 3677,
+      "images": 485,
+      "conf_threshold": 0.3,
+      "weights": "D:\\Desktop\\Project_real\\models\\detector\\cow_yolo11n_cbvd.pt",
+      "classes": null,
+      "ms_per_image": 82.1,
+      "imgsz": 416,
+      "model_names": {
+        "0": "item"
+      }
+    },
+    "yolo11n_coco_cow": {
+      "AP50": 0.2207,
+      "precision_at_conf": 0.659,
+      "recall_at_conf": 0.1246,
+      "count_MAE": 6.161,
+      "gt_boxes": 3677,
+      "images": 485,
+      "conf_threshold": 0.25,
+      "weights": "D:\\Desktop\\Project_real\\models\\pretrained\\yolo11n.pt",
+      "classes": [
+        19
+      ],
+      "ms_per_image": 122.5,
+      "imgsz": 640,
+      "model_names": null
+    },
+    "yolo11n_coco_any_animal": {
+      "AP50": 0.2326,
+      "precision_at_conf": 0.5995,
+      "recall_at_conf": 0.1392,
+      "count_MAE": 5.841,
+      "gt_boxes": 3677,
+      "images": 485,
+      "conf_threshold": 0.25,
+      "weights": "D:\\Desktop\\Project_real\\models\\pretrained\\yolo11n.pt",
+      "classes": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "ms_per_image": 120.9,
+      "imgsz": 640,
+      "model_names": null
+    },
+    "yolov8n_coco_cow": {
+      "AP50": 0.2045,
+      "precision_at_conf": 0.6783,
+      "recall_at_conf": 0.1164,
+      "count_MAE": 6.305,
+      "gt_boxes": 3677,
+      "images": 485,
+      "conf_threshold": 0.25,
+      "weights": "D:\\Desktop\\Project_real\\models\\pretrained\\yolov8n.pt",
+      "classes": [
+        19
+      ],
+      "ms_per_image": 120.1,
+      "imgsz": 640,
+      "model_names": null
+    },
+    "yolov8n_coco_any_animal": {
+      "AP50": 0.2093,
+      "precision_at_conf": 0.6222,
+      "recall_at_conf": 0.1267,
+      "count_MAE": 6.074,
+      "gt_boxes": 3677,
+      "images": 485,
+      "conf_threshold": 0.25,
+      "weights": "D:\\Desktop\\Project_real\\models\\pretrained\\yolov8n.pt",
+      "classes": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "ms_per_image": 120.5,
+      "imgsz": 640,
+      "model_names": null
+    },
+    "old_finetuned_yolo11n_LEAKY": {
+      "AP50": 0.9637,
+      "precision_at_conf": 0.8713,
+      "recall_at_conf": 0.9519,
+      "count_MAE": 0.948,
+      "gt_boxes": 3677,
+      "images": 485,
+      "conf_threshold": 0.25,
+      "weights": "D:\\Desktop\\Major_Project0\\Projecttttttt\\CowCareAI\\runs\\detect\\models\\cow_detector\\weights\\best.pt",
+      "classes": null,
+      "ms_per_image": 118.0,
+      "imgsz": 640,
+      "model_names": {
+        "0": "cow"
+      }
+    }
+  },
+  "in_use": "D:\\Desktop\\Project_real\\models\\detector\\cow_yolo11n_cbvd.pt",
+  "caveats": [
+    "Confidence threshold of the deployed detector (0.30) was chosen on VAL videos; other rows use 0.25.",
+    "GT boxes may omit partially visible cows; precision is a lower bound for all detectors.",
+    "old_finetuned_yolo11n_LEAKY was trained on a random per-image split of all CBVD keyframes (previous project); it has seen these test videos, so its scores are optimistic."
+  ]
+}

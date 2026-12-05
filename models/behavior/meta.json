@@ -1,0 +1,46 @@
+{
+  "version": "20261022-031858",
+  "backbone": "torchvision efficientnet_b0 IMAGENET1K_V1 (frozen)",
+  "imgsz": 224,
+  "crop_context": 0.1,
+  "heads": {
+    "primary": {
+      "model": "mlp256_alpha0.001",
+      "classes": [
+        "Drinking_Water",
+        "Foraging",
+        "Lying_Down",
+        "Rumination",
+        "Standing"
+      ]
+    },
+    "posture": {
+      "model": "mlp256_alpha0.01",
+      "classes": [
+        "lying",
+        "stand"
+      ]
+    },
+    "activity": {
+      "model": "mlp256_alpha0.001",
+      "classes": [
+        "drinking",
+        "foraging",
+        "none",
+        "rumination"
+      ]
+    }
+  },
+  "split": "within each camera block: contiguous video-ID ranges 70/15/15 (train/val/test)",
+  "n_boxes": {
+    "train": 16906,
+    "val": 4723,
+    "test": 3670
+  },
+  "n_videos": {
+    "train": 375,
+    "val": 81,
+    "test": 81
+  },
+  "sklearn": "1.7.2"
+}

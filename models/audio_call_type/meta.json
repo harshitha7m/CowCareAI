@@ -1,0 +1,45 @@
+{
+  "task": "call_type",
+  "version": "20261022-022833",
+  "features": "handcrafted",
+  "C": 0.01,
+  "threshold": 0.2,
+  "labels": {
+    "0": "LFC",
+    "1": "HFC"
+  },
+  "positive_label": "HFC",
+  "window_s": 2.0,
+  "hop_s": 1.0,
+  "sample_rate": 16000,
+  "aggregation": "mean of window probabilities per clip",
+  "manifest": "bovinetalk_annotated",
+  "group_column": "cow_id",
+  "include_bt_copies": false,
+  "n_train_clips": 855,
+  "n_test_clips": 234,
+  "train_groups": [
+    "0586",
+    "1884",
+    "2112",
+    "2122",
+    "2124",
+    "2126",
+    "2134",
+    "3872",
+    "3876",
+    "5382",
+    "5444",
+    "6604",
+    "9238",
+    "9244",
+    "9245"
+  ],
+  "test_groups": [
+    "1882",
+    "2400",
+    "5102",
+    "5420"
+  ],
+  "sklearn": "1.7.2"
+}

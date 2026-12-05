@@ -1,0 +1,31 @@
+# MediaMTX config for the CowCareAI *simulated* camera (development only).
+# Only RTSP on localhost; every other protocol and the control API are switched off.
+logLevel: warn
+rtspAddress: 127.0.0.1:8554
+rtspTransports: [tcp]   # no UDP listeners
+rtmp: no
+hls: no
+webrtc: no
+srt: no
+api: no
+metrics: no
+pprof: no
+playback: no
+moq: no
+
+authInternalUsers:
+  # the local FFmpeg "camera" publishes without a password (localhost only)
+  - user: any
+    pass:
+    ips: ['127.0.0.1/32', '::1/128']
+    permissions:
+      - action: publish
+  # readers (CowCareAI, VLC) must log in like with a real camera
+  - user: simcam
+    pass: simcam123
+    ips: []
+    permissions:
+      - action: read
+
+paths:
+  all_others:

@@ -1,0 +1,76 @@
+
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Local editor configuration
+.claude/
+.vscode/
+.idea/
+
+# Frontend dependencies and build
+node_modules/
+frontend/dist/
+
+# Datasets and raw data
+/data/
+/datasets/
+/audio_data_real/
+/video_data_real/
+
+# Databases
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+
+# Runtime files
+uploads/
+outputs/jobs/
+outputs/cctv/
+
+# Pretrained model weights
+models/pretrained/*
+!models/pretrained/audioset_class_labels_indices.csv
+
+# Backup and experimental models
+models/*_backup_*/
+models/audio_stress_with_bt_copies/
+models/detector/stage1_frozen_best.pt
+models/detector/stage2_best.pt
+
+# Training logs and backup reports
+models/detector/train_log*.txt
+outputs/reports/*backup*
+*.log
+
+# MediaMTX executable and local configuration
+tools/mediamtx/mediamtx.exe
+tools/mediamtx/mediamtx.yml
+tools/mediamtx/checksums.sha256
+
+# Local project utilities
+project_structure.txt
+source_file_list.txt
+create_project_zip.py
+create_source_zip.py
+show_structure.py
+
+# Archives
+*.zip
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db
